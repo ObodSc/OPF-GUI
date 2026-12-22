@@ -1,0 +1,44 @@
+/**
+ * OPF
+ * Dibuat oleh ObodSC
+ */
+
+function doGet(e) {
+  var keyDicari = (e.parameter.key || "").trim().toUpperCase();
+
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+  var data = sheet.getDataRange().getValues();
+
+  // Baris 0 = header, mulai dari baris 1
+  for (var i = 1; i < data.length; i++) {
+    var licenseKey = String(data[i][0] || "").trim().toUpperCase();
+    var namaDevice = data[i][1];
+    var tanggalExpired = data[i][2];
+    var status = data[i][3];
+
+    if (licenseKey === keyDicari) {
+      var expiredStr = formatTanggal(tanggalExpired);
+      var hasil = {
+        found: true,
+        nama_device: namaDevice,
+        expired: expiredStr,
+        status: String(status || "").trim().toLowerCase(),
+      };
+      return ContentService
+        .createTextOutput(JSON.stringify(hasil))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
+  }
+
+  // Tidak ditemukan
+  return ContentService
+    .createTextOutput(JSON.stringify({ found: false }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function formatTanggal(nilai) {
+  if (Object.prototype.toString.call(nilai) === "[object Date]") {
+    return Utilities.formatDate(nilai, Session.getScriptTimeZone(), "yyyy-MM-dd");
+  }
+  return String(nilai || "").trim();
+}

@@ -1,0 +1,53 @@
+{
+    "durasi_menit": 2.0,
+    "mode_durasi": "konten",
+    "jumlah_putaran": 0,
+    "mode_pembukaan": "keyword",
+    "jumlah_keyword": 5,
+    "koordinat_pencarian_x": 690,
+    "koordinat_pencarian_y": 40,
+    "koordinat_kedua_x": 190,
+    "koordinat_kedua_y": 180,
+    "ketuk_koordinat_kedua": false,
+    "jeda_buka_mode": "otomatis",
+    "jeda_enter_mode": "otomatis",
+    "jeda_setelah_buka": 20.0,
+    "jeda_setelah_klik_pencarian": 1.0,
+    "jeda_setelah_ketik": 0.5,
+    "jeda_setelah_enter": 6.0,
+    "hasil_tunggu_mode": "batas",
+    "hasil_batas_detik": 60.0,
+    "metode_keluar_youtube": "force_stop",
+    "jeda_pindah_aplikasi": 2.0,
+    "force_stop_mode_langsung": true,
+    "cara_pilih_hasil": "otomatis",
+    "percobaan_baca_layar": 3,
+    "verifikasi_setelah_ketuk": false,
+    "jeda_verifikasi": 3.0,
+    "mode_lanjut": "langsung",
+    "jeda_antar_tontonan": 3.0,
+    "coba_ulang_maks": 0,
+    "coba_ulang_jeda": 5.0,
+    "koordinat_per_device": {},
+    "metode_per_device": {},
+    "urutan_kunjungan": "acak",
+    "jadwal": {
+        "aktif": false,
+        "mulai": "08:00",
+        "berhenti": "22:00",
+        "hari": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "tunggu_selesai": true
+    },
+    "migrasi_keyword_inline": true,
+    "koordinat_semua": {
+        "opsi": "otomatis"
+    }
+}

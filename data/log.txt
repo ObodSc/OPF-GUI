@@ -1,0 +1,71 @@
+[2026-10-15 15:15:27] [INFO   ] Log dibersihkan oleh pengguna.
+[2026-10-15 15:16:13] [SUKSES ] License key valid, sisa 365684 hari.
+[2026-10-15 15:16:14] [INFO   ] 0 proxy dimuat dari proxy.txt.
+[2026-10-15 15:16:34] [INFO   ] Statistik di-reset oleh pengguna.
+[2026-10-15 15:17:03] [INFO   ] Logout dari lisensi. Menunggu license key baru...
+[2026-10-16 06:36:45] [INFO   ] Data statistik 2026-10-12 s/d 2026-10-15 dihapus (13 visit).
+[2026-10-16 06:37:03] [INFO   ] Data statistik 2026-10-12 s/d 2026-10-15 dihapus (13 visit).
+[2026-10-16 06:37:03] [INFO   ] Data statistik 2026-10-11 s/d 2026-10-15 dihapus (13 visit).
+[2026-10-16 06:37:25] [INFO   ] Data statistik 2026-10-12 s/d 2026-10-15 dihapus (13 visit).
+[2026-10-16 06:37:25] [INFO   ] Data statistik 2026-10-11 s/d 2026-10-15 dihapus (13 visit).
+[2026-10-16 06:37:25] [INFO   ] Data statistik 2026-10-07 s/d 2026-10-16 dihapus (4 visit).
+[2026-10-16 06:37:45] [WARNING] HP#1(...DEV1) -> gagal (Gagal membuka link). Coba ulang 1/2 dalam 1 detik...
+[2026-10-16 06:37:45] [WARNING] ULANG | HP#1(...DEV1) | kata | Gagal membuka link | 1/2
+[2026-10-16 06:37:45] [SUKSES ] DONE  | HP#1(...DEV1) | kata
+[2026-10-16 06:37:45] [WARNING] HP#1(...DEV1) -> gagal (Video tidak ditemukan di hasil pencarian). Coba ulang 1/2 dalam 1 detik...
+[2026-10-16 06:37:45] [WARNING] ULANG | HP#1(...DEV1) | kata | Video tidak ditemukan di hasil pencarian | 1/2
+[2026-10-16 06:37:45] [WARNING] HP#1(...DEV1) -> gagal (Video tidak ditemukan di hasil pencarian). Coba ulang 2/2 dalam 1 detik...
+[2026-10-16 06:37:45] [WARNING] ULANG | HP#1(...DEV1) | kata | Video tidak ditemukan di hasil pencarian | 2/2
+[2026-10-16 06:37:45] [ERROR  ] GAGAL | HP#1(...DEV1) | kata | Video tidak ditemukan di hasil pencarian
+[2026-10-16 06:37:45] [ERROR  ] GAGAL | HP#1(...DEV1) | kata | x
+[2026-10-16 06:37:45] [WARNING] DIHENTIKAN | HP#1(...DEV1) | kata
+[2026-10-16 06:37:45] [ERROR  ] GAGAL | HP#1(...DEV1) | kata | HP terputus (offline)
+[2026-10-16 06:37:52] [WARNING] HP#1(...DEV1) -> gagal (Gagal membuka link). Coba ulang 1/2 dalam 1 detik...
+[2026-10-16 06:37:52] [WARNING] ULANG | HP#1(...DEV1) | kata | Gagal membuka link | 1/2
+[2026-10-16 06:37:52] [SUKSES ] DONE  | HP#1(...DEV1) | kata
+[2026-10-16 06:37:52] [WARNING] HP#1(...DEV1) -> gagal (Video tidak ditemukan di hasil pencarian). Coba ulang 1/2 dalam 1 detik...
+[2026-10-16 06:37:52] [WARNING] ULANG | HP#1(...DEV1) | kata | Video tidak ditemukan di hasil pencarian | 1/2
+[2026-10-16 06:37:52] [WARNING] HP#1(...DEV1) -> gagal (Video tidak ditemukan di hasil pencarian). Coba ulang 2/2 dalam 1 detik...
+[2026-10-16 06:37:52] [WARNING] ULANG | HP#1(...DEV1) | kata | Video tidak ditemukan di hasil pencarian | 2/2
+[2026-10-16 06:37:52] [ERROR  ] GAGAL | HP#1(...DEV1) | kata | Video tidak ditemukan di hasil pencarian
+[2026-10-16 06:37:52] [ERROR  ] GAGAL | HP#1(...DEV1) | kata | x
+[2026-10-16 06:37:52] [WARNING] DIHENTIKAN | HP#1(...DEV1) | kata
+[2026-10-16 06:37:52] [ERROR  ] GAGAL | HP#1(...DEV1) | kata | HP terputus (offline)
+[2026-12-22 12:21:59] [SUKSES ] License key valid, sisa 365616 hari.
+[2026-12-22 12:21:59] [INFO   ] 0 proxy dimuat dari proxy.txt.
+[2026-12-22 12:22:49] [INFO   ] Statistik di-reset oleh pengguna.
+[2026-12-22 12:25:48] [PROSES ] Konversi link ke keyword dimulai (12 link).
+[2026-12-22 12:26:10] [SUKSES ] Konversi OK (1/12): https://youtu.be/RBumgq5yVrA?si=HFixbO7O_5G5U8Vj -> 5 keyword, dipakai #1 Passenger | Let Her Go; #1 Passenger | Let Her Go Passenger; #1 Passenger Passenger | Let Her Go; #1 Passenger | Let Her Go song; #1 Passenger | Let Her Go Passenger song
+[2026-12-22 12:26:28] [SUKSES ] Konversi OK (2/12): https://youtu.be/anMYu17aZT4?si=qKWzZhQZSSDCEe9j -> 5 keyword, dipakai #1 Isyana Sarasvati - Tetap Dalam Jiwa; #1 Isyana Sarasvati - Tetap Dalam Jiwa Isyana Sarasvati; #1 Isyana Sarasvati Isyana Sarasvati - Tetap Dalam Jiwa; #1 Isyana Sarasvati - Tetap Dalam Jiwa song; #1 Isyana Sarasvati - Tetap Dalam Jiwa Isyana Sarasvati song
+[2026-12-22 12:26:45] [SUKSES ] Konversi OK (3/12): https://youtu.be/rjxWmyl1NSY?si=-BTUuFZoRdp3lkcK -> 5 keyword, dipakai #1 CLBK - La Tasya Feat. Nayla Fardila La Tasya; #1 CLBK - La Tasya Feat. Nayla Fardila song; #1 CLBK - La Tasya Feat. Nayla Fardila La Tasya song
+[2026-12-22 12:27:07] [SUKSES ] Konversi OK (4/12): https://youtu.be/kffacxfA7G4?si=wv3oP70DnVMZ_KBL -> 5 keyword, dipakai #1 Justin Bieber - Baby ft. Ludacris; #1 Justin Bieber - Baby ft. Ludacris Justin Bieber; #1 Justin Bieber Justin Bieber - Baby ft. Ludacris; #1 Justin Bieber - Baby ft. Ludacris song; #1 Justin Bieber - Baby ft. Ludacris Justin Bieber song
+[2026-12-22 12:27:33] [SUKSES ] Konversi OK (5/12): https://youtu.be/anMYu17aZT4?si=0lAsJstfjzvlmovR -> 5 keyword, dipakai #1 Isyana Sarasvati - Tetap Dalam Jiwa; #1 Isyana Sarasvati - Tetap Dalam Jiwa Isyana Sarasvati; #1 Isyana Sarasvati Isyana Sarasvati - Tetap Dalam Jiwa; #1 Isyana Sarasvati - Tetap Dalam Jiwa song; #1 Isyana Sarasvati - Tetap Dalam Jiwa Isyana Sarasvati song
+[2026-12-22 12:27:59] [SUKSES ] Konversi OK (6/12): https://youtu.be/iKJBDeI-Elk?si=5J6yUWmRQJKD-T2v -> 5 keyword, dipakai #1 Imagine Dragons - Bad Liar by Anna Hamilton The Acoustic Room; #1 The Acoustic Room Imagine Dragons - Bad Liar by Anna Hamilton; #1 Imagine Dragons - Bad Liar by Anna Hamilton The Acoustic Room song
+[2026-12-22 12:28:20] [SUKSES ] Konversi OK (7/12): https://youtu.be/v_tnAgvhscw?si=XkPPEat9DLnCjS-a -> 5 keyword, dipakai #1 Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa; #1 Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa ell kiaa; #1 ell kiaa Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa; #1 Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa song; #1 Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa ell kiaa song
+[2026-12-22 12:28:39] [SUKSES ] Konversi OK (8/12): https://youtu.be/50VNCymT-Cs?si=TfLLGUoEq0bkLWcm -> 5 keyword, dipakai #1 Alec Benjamin - Let Me Down Slowly; #1 Alec Benjamin - Let Me Down Slowly Alec Benjamin; #1 Alec Benjamin Alec Benjamin - Let Me Down Slowly; #1 Alec Benjamin - Let Me Down Slowly song; #1 Alec Benjamin - Let Me Down Slowly Alec Benjamin song
+[2026-12-22 12:28:57] [SUKSES ] Konversi OK (9/12): https://youtu.be/ZT2T9jyojwo?si=TN-sqWBIaEKa7gFt -> 5 keyword, dipakai #1 Nan Ko Paham - La Tasya; #1 Nan Ko Paham - La Tasya La Tasya; #1 La Tasya Nan Ko Paham - La Tasya; #1 Nan Ko Paham - La Tasya song; #1 Nan Ko Paham - La Tasya La Tasya song
+[2026-12-22 12:29:20] [SUKSES ] Konversi OK (10/12): https://youtu.be/cMYYpvXPLkE?si=tkxHbQpapAeUfCat -> 5 keyword, dipakai #1 Christina Perri - A Thousand Years Good Vibes; #1 Good Vibes Christina Perri - A Thousand Years; #1 Christina Perri - A Thousand Years Good Vibes song
+[2026-12-22 12:29:39] [SUKSES ] Konversi OK (11/12): https://youtu.be/CMcZN-_AEm0?si=8lFdWQ2xl32-Uf2T -> 5 keyword, dipakai #3 NENEKKU PAHLAWANKU - WALI BAND Cover Lirik Ivan Sany Ivan keun
+[2026-12-22 12:29:58] [SUKSES ] Konversi OK (12/12): https://youtu.be/t9VWICGOD90?si=dCbmzUNjihJhhhrD -> 5 keyword, dipakai #1 GHEA INDRAWARI - JIWA YANG BERSEDIH; #1 GHEA INDRAWARI - JIWA YANG BERSEDIH HITS Records; #1 HITS Records GHEA INDRAWARI - JIWA YANG BERSEDIH; #1 GHEA INDRAWARI - JIWA YANG BERSEDIH song; #1 GHEA INDRAWARI - JIWA YANG BERSEDIH HITS Records song
+[2026-12-22 12:29:58] [INFO   ] Konversi selesai: 12 berhasil, 0 gagal.
+[2026-12-22 12:34:23] [PROSES ] Konversi link ke keyword dimulai (15 link).
+[2026-12-22 12:34:44] [SUKSES ] Konversi OK (1/15): https://youtu.be/RBumgq5yVrA?si=HFixbO7O_5G5U8Vj -> 5 keyword, dipakai #1 Passenger | Let Her Go; #1 Passenger | Let Her Go Passenger; #1 Passenger Passenger | Let Her Go; #1 Passenger | Let Her Go song; #1 Passenger | Let Her Go Passenger song
+[2026-12-22 12:35:05] [SUKSES ] Konversi OK (2/15): https://youtu.be/anMYu17aZT4?si=qKWzZhQZSSDCEe9j -> 5 keyword, dipakai #1 Isyana Sarasvati - Tetap Dalam Jiwa; #1 Isyana Sarasvati - Tetap Dalam Jiwa Isyana Sarasvati; #1 Isyana Sarasvati Isyana Sarasvati - Tetap Dalam Jiwa; #1 Isyana Sarasvati - Tetap Dalam Jiwa song; #1 Isyana Sarasvati - Tetap Dalam Jiwa Isyana Sarasvati song
+[2026-12-22 12:35:26] [SUKSES ] Konversi OK (3/15): https://youtu.be/rjxWmyl1NSY?si=-BTUuFZoRdp3lkcK -> 5 keyword, dipakai #1 CLBK - La Tasya Feat. Nayla Fardila La Tasya; #1 CLBK - La Tasya Feat. Nayla Fardila song; #1 CLBK - La Tasya Feat. Nayla Fardila La Tasya song
+[2026-12-22 12:35:47] [SUKSES ] Konversi OK (4/15): https://youtu.be/kffacxfA7G4?si=wv3oP70DnVMZ_KBL -> 5 keyword, dipakai #1 Justin Bieber - Baby ft. Ludacris; #1 Justin Bieber - Baby ft. Ludacris Justin Bieber; #1 Justin Bieber Justin Bieber - Baby ft. Ludacris; #1 Justin Bieber - Baby ft. Ludacris song; #1 Justin Bieber - Baby ft. Ludacris Justin Bieber song
+[2026-12-22 12:36:06] [SUKSES ] Konversi OK (5/15): https://youtu.be/anMYu17aZT4?si=0lAsJstfjzvlmovR -> 5 keyword, dipakai #1 Isyana Sarasvati - Tetap Dalam Jiwa; #1 Isyana Sarasvati - Tetap Dalam Jiwa Isyana Sarasvati; #1 Isyana Sarasvati Isyana Sarasvati - Tetap Dalam Jiwa; #1 Isyana Sarasvati - Tetap Dalam Jiwa song; #1 Isyana Sarasvati - Tetap Dalam Jiwa Isyana Sarasvati song
+[2026-12-22 12:36:26] [SUKSES ] Konversi OK (6/15): https://youtu.be/iKJBDeI-Elk?si=5J6yUWmRQJKD-T2v -> 5 keyword, dipakai #1 Imagine Dragons - Bad Liar by Anna Hamilton The Acoustic Room; #1 The Acoustic Room Imagine Dragons - Bad Liar by Anna Hamilton; #1 Imagine Dragons - Bad Liar by Anna Hamilton song; #1 Imagine Dragons - Bad Liar by Anna Hamilton The Acoustic Room song
+[2026-12-22 12:36:44] [SUKSES ] Konversi OK (7/15): https://youtu.be/v_tnAgvhscw?si=XkPPEat9DLnCjS-a -> 5 keyword, dipakai #1 Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa; #1 Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa ell kiaa; #1 ell kiaa Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa; #1 Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa song; #1 Kembali Pulang - Suara Kayu ft. Feby Putri || cover ell kiaa ell kiaa song
+[2026-12-22 12:37:13] [SUKSES ] Konversi OK (8/15): https://youtu.be/50VNCymT-Cs?si=TfLLGUoEq0bkLWcm -> 5 keyword, dipakai #1 Alec Benjamin - Let Me Down Slowly; #1 Alec Benjamin - Let Me Down Slowly Alec Benjamin; #1 Alec Benjamin Alec Benjamin - Let Me Down Slowly; #1 Alec Benjamin - Let Me Down Slowly song; #1 Alec Benjamin - Let Me Down Slowly Alec Benjamin song
+[2026-12-22 12:37:33] [SUKSES ] Konversi OK (9/15): https://youtu.be/ZT2T9jyojwo?si=TN-sqWBIaEKa7gFt -> 5 keyword, dipakai #1 Nan Ko Paham - La Tasya; #1 Nan Ko Paham - La Tasya La Tasya; #1 La Tasya Nan Ko Paham - La Tasya; #1 Nan Ko Paham - La Tasya song; #1 Nan Ko Paham - La Tasya La Tasya song
+[2026-12-22 12:37:52] [SUKSES ] Konversi OK (10/15): https://youtu.be/cMYYpvXPLkE?si=tkxHbQpapAeUfCat -> 5 keyword, dipakai #1 Good Vibes Christina Perri - A Thousand Years; #1 Christina Perri - A Thousand Years Good Vibes song
+[2026-12-22 12:38:15] [SUKSES ] Konversi OK (11/15): https://youtu.be/t9VWICGOD90?si=dCbmzUNjihJhhhrD -> 5 keyword, dipakai #1 GHEA INDRAWARI - JIWA YANG BERSEDIH; #1 GHEA INDRAWARI - JIWA YANG BERSEDIH HITS Records; #1 HITS Records GHEA INDRAWARI - JIWA YANG BERSEDIH; #1 GHEA INDRAWARI - JIWA YANG BERSEDIH song; #1 GHEA INDRAWARI - JIWA YANG BERSEDIH HITS Records song
+[2026-12-22 12:38:36] [SUKSES ] Konversi OK (12/15): https://youtu.be/gEo8IrFbecM?si=n3SpPYjlSYUagX27 -> 5 keyword, dipakai #3 Alec Benjamin - Let Me Down Slowly Alec Benjamin
+[2026-12-22 12:38:59] [SUKSES ] Konversi OK (13/15): https://youtu.be/zABLecsR5UE?si=-bEpDBibIY8_ghlV -> 5 keyword, dipakai #1 Lewis Capaldi - Someone You Loved; #1 Lewis Capaldi - Someone You Loved Lewis Capaldi; #1 Lewis Capaldi Lewis Capaldi - Someone You Loved; #1 Lewis Capaldi - Someone You Loved song; #1 Lewis Capaldi - Someone You Loved Lewis Capaldi song
+[2026-12-22 12:39:24] [SUKSES ] Konversi OK (14/15): https://youtu.be/Jtauh8GcxBY?si=izycY40CirU_n3S7 -> 5 keyword, dipakai #1 Lewis Capaldi Lewis Capaldi - Before You Go
+[2026-12-22 12:39:47] [SUKSES ] Konversi OK (15/15): https://youtu.be/mWRsgZuwf_8?si=RnnpNitStbwfG7N1 -> 5 keyword, dipakai #1 Imagine Dragons - Demons; #1 Imagine Dragons - Demons ImagineDragons; #1 ImagineDragons Imagine Dragons - Demons; #1 Imagine Dragons - Demons ImagineDragons song
+[2026-12-22 12:39:48] [INFO   ] Konversi selesai: 15 berhasil, 0 gagal.
+[2026-12-22 12:48:13] [SUKSES ] License key valid, sisa 365616 hari.
+[2026-12-22 12:48:13] [INFO   ] 0 proxy dimuat dari proxy.txt.
+[2026-12-22 12:50:24] [INFO   ] Statistik di-reset oleh pengguna.
+[2026-12-22 12:52:25] [INFO   ] Logout dari lisensi. Menunggu license key baru...
